@@ -336,7 +336,7 @@ export default function TestimonialsSection() {
 
                         {/* Review */}
 
-                        <blockquote className="testimonial-content-item text-base leading-relaxed text-foreground/85 lg:text-lg">
+                        <blockquote className="testimonial-content-item italic text-base leading-relaxed text-foreground/85 lg:text-[17px]">
                           {item.quote}
                         </blockquote>
 
