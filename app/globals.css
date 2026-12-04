@@ -22,7 +22,7 @@ html {
 
 :root {
   --background: #ffffff;
-  --foreground: #ededed;
+  --foreground: #171717;
 }
 
 @theme inline {
@@ -34,7 +34,7 @@ html {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #ededed;
+    --background: #0a0a0a;
     --foreground: #ededed;
   }
 }
