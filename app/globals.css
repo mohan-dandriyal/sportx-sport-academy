@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+html {
+  scroll-padding-top: var(--site-header-offset, 5rem);
+}
+
+@utility section-spacing {
+  @apply py-7 md:py-10;
+}
+
+@utility section-inset {
+  @apply px-6 md:px-8 lg:px-12;
+}
+
+@utility section-subtitle {
+  @apply mb-3 inline-block max-w-full text-[11px] font-semibold uppercase leading-snug tracking-[0.14em] text-primary dark:rounded-sm dark:bg-sky-50 dark:px-2 dark:py-1;
+}
+
+*{
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: #245475;
+  --color-dark: #061426;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* SportX Testimonial Slider */
+
+.sportx-testimonial-swiper .swiper-wrapper {
+  align-items: stretch;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sportx-testimonial-swiper .swiper-slide {
+  height: auto;
+}
+

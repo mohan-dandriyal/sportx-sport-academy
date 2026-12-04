@@ -1,0 +1,703 @@
+{
+  "common": {
+    "site": {
+      "title": "SportX Sports Academy",
+      "language": "en"
+    },
+    "swiperAccessibility": {
+      "firstSlideMessage": "This is the first slide",
+      "lastSlideMessage": "This is the last slide",
+      "paginationBulletMessage": "Go to slide {{index}}",
+      "slideLabelMessage": "{{index}} / {{slidesLength}}"
+    },
+    "globalUI": {
+      "loadingText": "Loading WedBliss Experience...",
+      "notFoundText": "Page Not Found"
+    },
+    "Footer": {
+      "logoImage": "/main logo/sportx-light-logo.png",
+      "logoAlt": "SportX Sports Academy Logo",
+      "brandTitle": "SportX",
+      "homeLink": { "url": "#home", "label": "SportX Home" },
+      "labels": {
+        "socialMedia": "Social media",
+        "explore": "Explore",
+        "programs": "Training programs",
+        "contact": "Get in touch",
+        "backToTop": "Back to top"
+      },
+      "copyrightText": "Copyright © 2026 SportX Sports Academy. All rights reserved. Powered By Lestow.",
+      "description": "Transforming passion into performance through professional coaching, dedicated sports training, and a thriving athletic community.",
+      "socialLinks": [
+        {
+          "id": "fs1",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com"
+        },
+        {
+          "id": "fs2",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": "fs3",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "id": "fs4",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com"
+        }
+      ],
+      "quickLinks": [
+        {
+          "id": "ql1",
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "id": "ql2",
+          "label": "About Us",
+          "url": "#about"
+        },
+        {
+          "id": "ql3",
+          "label": "Sports",
+          "url": "#services"
+        },
+        {
+          "id": "ql4",
+          "label": "Our Coaches",
+          "url": "#team"
+        },
+        {
+          "id": "ql5",
+          "label": "Gallery",
+          "url": "#gallery"
+        },
+        {
+          "id": "ql6",
+          "label": "Testimonials",
+          "url": "#testimonials"
+        },
+        {
+          "id": "ql7",
+          "label": "Contact Us",
+          "url": "#contact"
+        }
+      ],
+      "servicesLinks": [
+        {
+          "id": "sl1",
+          "label": "Football Training",
+          "url": "#services"
+        },
+        {
+          "id": "sl2",
+          "label": "Basketball Coaching",
+          "url": "#services"
+        },
+        {
+          "id": "sl3",
+          "label": "Athletics & Fitness",
+          "url": "#services"
+        },
+        {
+          "id": "sl4",
+          "label": "Cricket Academy",
+          "url": "#services"
+        }
+      ],
+      "contactInfo": {
+        "address": "123 Main St, New York, NY, USA",
+        "phone": "+91 XXXXX XXXXX",
+        "email": "info@xyz.com"
+      }
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "homeUrl": "/",
+              "labels": {
+                "desktopNavigation": "Main navigation",
+                "mobileNavigation": "Mobile navigation",
+                "openMenu": "Open navigation menu",
+                "closeMenu": "Close navigation menu"
+              },
+              "logo": "/main%20logo/sportx-dark-logo.png",
+              "logoAlt": "SportX Sports Academy",
+              "logoLink": "/",
+              "labels": {
+                "desktopNavigation": "Main navigation",
+                "mobileNavigation": "Mobile navigation",
+                "openMenu": "Open navigation menu",
+                "closeMenu": "Close navigation menu"
+              },
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Sports",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-team",
+                  "label": "Our Coaches",
+                  "url": "#team"
+                },
+                {
+                  "id": "nl-gallery",
+                  "label": "Gallery",
+                  "url": "#gallery"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                }
+              ],
+              "contactButton": {
+                "text": "Contact Us",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "navigation": { "prevSlideMessage": "Previous hero slide", "nextSlideMessage": "Next hero slide" },
+              "slides": [
+                {
+                  "id": "hero-1",
+                  "subtitle": "Train Today. Champion Tomorrow.",
+                  "title": "Unleash Your",
+                  "highlight": "Sports Potential",
+                  "description": "Discover your strength, master your skills, and achieve greatness with SportX Sports Academy.",
+                  "image": "/hero/slide-1.webp",
+                  "alt": "Professional football player training in a stadium",
+                  "button": {
+                    "label": "Explore Programs",
+                    "url": "#programs"
+                  }
+                },
+                {
+                  "id": "hero-2",
+                  "subtitle": "Built for Every Athlete",
+                  "title": "Train Hard.",
+                  "highlight": "Play Strong.",
+                  "description": "Elevate your performance with expert coaching and professional sports facilities.",
+                  "image": "/hero/slide-2.webp",
+                  "alt": "Basketball athlete playing on an indoor court",
+                  "button": {
+                    "label": "Explore Sports",
+                    "url": "#services"
+                  }
+                },
+                {
+                  "id": "hero-3",
+                  "subtitle": "Your Journey Starts Here",
+                  "title": "Push Limits.",
+                  "highlight": "Achieve More.",
+                  "description": "Build confidence, improve fitness, and become part of a passionate sporting community.",
+                  "image": "/hero/slide-3.webp",
+                  "alt": "Professional athletes training on a running track",
+                  "button": {
+                    "label": "Join Academy",
+                    "url": "#contact"
+                  }
+                }
+              ],
+              "settings": {
+                "autoplay": true,
+                "interval": 6500,
+                "speed": 1400
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "OUR PASSION. YOUR PERFORMANCE.",
+              "title1": "If You Can Dream It,",
+              "title2": "You Can Achieve It.",
+              "description1": "At SportX Sports Academy, we transform passion into performance through professional coaching, dedicated training, and a supportive sporting environment.",
+              "description2": "From beginners to competitive athletes, we empower every individual to build confidence, develop skills, and achieve their sporting goals.",
+              "stats": [
+                {
+                  "id": "s1",
+                  "number": "650",
+                  "suffix": "+",
+                  "text": "Athletes Trained",
+                  "icon": "FaUsers"
+                },
+                {
+                  "id": "s2",
+                  "number": "12",
+                  "suffix": "Years",
+                  "text": "Coaching Experience",
+                  "icon": "FaRegCalendarAlt"
+                },
+                {
+                  "id": "s3",
+                  "number": "99",
+                  "suffix": "%",
+                  "text": "Athlete Satisfaction",
+                  "icon": "FaRegCheckCircle"
+                }
+              ],
+              "imageMain": "/other/about_big.webp",
+              "imageMainAlt": "Athletes training at SportX Sports Academy",
+              "imageSmall": "/other/about_small.webp",
+              "imageSmallAlt": "Professional sports coaching and athletic training",
+              "button": { "label": "Join Our Academy", "url": "#contact" }
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "navigation": { "prevSlideMessage": "Previous sport", "nextSlideMessage": "Next sport" },
+              "button": { "label": "Explore More", "ariaLabel": "Explore {title}" },
+              "subtitle": "EXPLORE OUR SPORTS",
+              "title1": "Built For",
+              "title2": "Champions",
+              "description": "Discover your passion, sharpen your skills, and elevate your performance with our professional sports training programs.",
+              "services": [
+                {
+                  "id": "s1",
+                  "title": "Football Training",
+                  "description": "Master ball control, teamwork, tactical skills, and match performance with professional football coaching.",
+                  "image": "/other/service_football.webp",
+                  "icon": "FaFutbol",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s2",
+                  "title": "Basketball Training",
+                  "description": "Develop shooting, dribbling, agility, and competitive game skills through dedicated basketball sessions.",
+                  "image": "/other/service_basketball.webp",
+                  "icon": "FaBasketballBall",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s3",
+                  "title": "Athletics & Fitness",
+                  "description": "Improve speed, endurance, strength, and overall athletic performance with structured training programs.",
+                  "image": "/other/service_athletics.webp",
+                  "icon": "FaRunning",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s4",
+                  "title": "Tennis Coaching",
+                  "description": "Enhance your technique, footwork, coordination, and court confidence with expert tennis coaching.",
+                  "image": "/other/service_tennis.webp",
+                  "icon": "FaTableTennis",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s5",
+                  "title": "Cricket Academy",
+                  "description": "Build batting, bowling, fielding, and match strategies with dedicated cricket training sessions.",
+                  "image": "/other/service_cricket.webp",
+                  "icon": "FaBaseballBall",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s6",
+                  "title": "Swimming Training",
+                  "description": "Develop swimming techniques, water confidence, stamina, and competitive performance.",
+                  "image": "/other/service_swimming.webp",
+                  "icon": "FaSwimmer",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s7",
+                  "title": "Badminton Coaching",
+                  "description": "Improve racket control, reaction speed, footwork, and match-winning techniques.",
+                  "image": "/other/service_badminton.webp",
+                  "icon": "FaTableTennis",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s8",
+                  "title": "Volleyball Training",
+                  "description": "Strengthen serving, passing, spiking, and teamwork through professional volleyball coaching.",
+                  "image": "/other/service_volleyball.webp",
+                  "icon": "FaVolleyballBall",
+                  "url": "#contact"
+                }
+              ]
+            }
+          }
+        },
+        "OurTeam": {
+          "variants": {
+            "WedBlissOurTeam2": {
+              "navigation": { "prevSlideMessage": "Previous team member", "nextSlideMessage": "Next team member" },
+              "button": { "url": "#contact", "ariaLabel": "Enquire about training with {name}" },
+              "subtitle": "OUR PROFESSIONAL TEAM",
+              "title1": "Meet Our",
+              "title2": "Coaches",
+              "description": "Learn from experienced, dedicated, and passionate coaches committed to bringing out your best performance.",
+              "members": [
+                {
+                  "id": "team-1",
+                  "name": "David Miller",
+                  "designation": "Basketball Coach",
+                  "image": "/other/coach_basketball.webp"
+                },
+                {
+                  "id": "team-2",
+                  "name": "Emma Clark",
+                  "designation": "Volleyball Coach",
+                  "image": "/other/coach_volleyball.webp"
+                },
+                {
+                  "id": "team-3",
+                  "name": "James Carter",
+                  "designation": "Fitness Coach",
+                  "image": "/other/coach_fitness.webp"
+                },
+                {
+                  "id": "team-4",
+                  "name": "Ryan Brooks",
+                  "designation": "Football Coach",
+                  "image": "/other/coach_football.webp"
+                },
+                {
+                  "id": "team-5",
+                  "name": "Daniel Wilson",
+                  "designation": "Cricket Coach",
+                  "image": "/other/coach_cricket.webp"
+                },
+                {
+                  "id": "team-6",
+                  "name": "Sophia Morgan",
+                  "designation": "Swimming Coach",
+                  "image": "/other/coach_swimming.webp"
+                },
+                {
+                  "id": "team-7",
+                  "name": "Alex Parker",
+                  "designation": "Tennis Coach",
+                  "image": "/other/coach_tennis.webp"
+                },
+                {
+                  "id": "team-8",
+                  "name": "Olivia Bennett",
+                  "designation": "Badminton Coach",
+                  "image": "/other/coach_badminton.webp"
+                }
+              ]
+            }
+          }
+        },
+        "WhatWeDo": {
+          "variants": {
+            "WedBlissWhatWeDo2": {
+              "subtitle": "THE WEDBLISS STANDARD",
+              "title1": "Flawless Execution,",
+              "title2": "Artful",
+              "title3": "Detailing",
+              "description": "We partner with elite international suppliers, award-winning florists, and Michelin-inspired chefs to ensure every dimension of your event dazzles.",
+              "image": "/other/what_we_do.webp",
+              "features": [
+                {
+                  "id": "p1",
+                  "icon": "FaBirthdayCake",
+                  "title": "Haute Cuisine & Decor",
+                  "description": "Sensory dining experiences paired with enchanting floral canopies and handcrafted table scapes."
+                },
+                {
+                  "id": "p2",
+                  "icon": "FaMapMarkedAlt",
+                  "title": "Charming Venues",
+                  "description": "Exclusive access to private villas, heritage castles, and sun-kissed coastlines."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "WedBlissGallery2": {
+              "navigation": { "prevSlideMessage": "Previous gallery image", "nextSlideMessage": "Next gallery image" },
+              "labels": {
+                "viewPhoto": "View {description}",
+                "dialog": "Sports gallery image viewer",
+                "close": "Close popup",
+                "previousImage": "Previous image",
+                "nextImage": "Next image",
+                "viewImage": "View image {number}"
+              },
+              "subtitle": "CAPTURING THE SPIRIT OF SPORTS",
+              "title1": "Moments of",
+              "title2": "Greatness",
+              "description": "Explore the passion, dedication, and unforgettable sporting moments that define the SportX Sports Academy experience.",
+              "images": [
+                {
+                  "id": "gal1",
+                  "image": "/other/gallery_1.webp",
+                  "alt": "Football players competing on the field"
+                },
+                {
+                  "id": "gal2",
+                  "image": "/other/gallery_2.webp",
+                  "alt": "Basketball athlete performing a slam dunk"
+                },
+                {
+                  "id": "gal3",
+                  "image": "/other/gallery_3.webp",
+                  "alt": "Cricket batsman playing a powerful shot"
+                },
+                {
+                  "id": "gal4",
+                  "image": "/other/gallery_4.webp",
+                  "alt": "Professional athlete sprinting on a running track"
+                },
+                {
+                  "id": "gal5",
+                  "image": "/other/gallery_5.webp",
+                  "alt": "Tennis player practicing on the court"
+                },
+                {
+                  "id": "gal6",
+                  "image": "/other/gallery_6.webp",
+                  "alt": "Competitive swimmer training in a swimming pool"
+                },
+                {
+                  "id": "gal7",
+                  "image": "/other/gallery_7.webp",
+                  "alt": "Badminton athlete performing a jumping smash"
+                },
+                {
+                  "id": "gal8",
+                  "image": "/other/gallery_8.webp",
+                  "alt": "Volleyball players competing in a sports arena"
+                },
+                {
+                  "id": "gal9",
+                  "image": "/other/gallery_9.webp",
+                  "alt": "Boxing athlete practicing punching techniques"
+                },
+                {
+                  "id": "gal10",
+                  "image": "/other/gallery_10.webp",
+                  "alt": "Professional cyclist training on an outdoor track"
+                },
+                {
+                  "id": "gal11",
+                  "image": "/other/gallery_11.webp",
+                  "alt": "Fitness athlete performing strength training"
+                },
+                {
+                  "id": "gal12",
+                  "image": "/other/gallery_12.webp",
+                  "alt": "Martial arts athletes practicing combat techniques"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "navigation": { "prevSlideMessage": "Previous testimonial", "nextSlideMessage": "Next testimonial" },
+              "ratingLabel": "{rating} out of {maximum} stars",
+              "maximumRating": 5,
+              "subtitle": "VOICES OF OUR ATHLETES",
+              "title1": "What Our",
+              "title2": "Athletes Say",
+              "description": "Discover inspiring experiences from athletes who have improved their skills, built confidence, and pursued their sporting dreams with SportX.",
+              "testimonials": [
+                {
+                  "id": "t1",
+                  "name": "David Miller",
+                  "location": "Football Athlete",
+                  "quote": "SportX has transformed my football skills and confidence. The professional coaches, structured training sessions, and supportive environment motivate me to improve every day and perform better on the field.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_1.webp"
+                },
+                {
+                  "id": "t2",
+                  "name": "Sarah Mitchell",
+                  "location": "Basketball Athlete",
+                  "quote": "The training experience at SportX has been incredible. My shooting accuracy, agility, and overall performance have improved significantly. The coaches genuinely care about every athlete's personal growth and success.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_2.webp"
+                },
+                {
+                  "id": "t3",
+                  "name": "Arjun Sharma",
+                  "location": "Cricket Athlete",
+                  "quote": "Joining SportX was one of my best sporting decisions. The expert coaching and personalized practice sessions helped me develop stronger batting techniques, better match awareness, and greater confidence.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_3.webp"
+                },
+                {
+                  "id": "t4",
+                  "name": "Emma Wilson",
+                  "location": "Swimming Athlete",
+                  "quote": "The swimming program helped me overcome my fears and develop excellent techniques. Every session is engaging, challenging, and rewarding. I feel stronger and more confident in the water.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_4.webp"
+                },
+                {
+                  "id": "t5",
+                  "name": "James Anderson",
+                  "location": "Fitness & Athletics",
+                  "quote": "SportX provides the perfect environment for athletes to grow. Their structured fitness programs have improved my strength, endurance, and discipline while keeping me motivated throughout my training journey.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_5.webp"
+                },
+                {
+                  "id": "t6",
+                  "name": "Priya Kapoor",
+                  "location": "Badminton Athlete",
+                  "quote": "The dedicated coaches at SportX helped me improve my footwork, reaction speed, and playing techniques. Their encouragement and professional guidance have made a remarkable difference in my performance.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_6.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "WedBlissFaq2": {
+              "subtitle": "CURIOUS MINDS",
+              "title1": "Frequently Asked",
+              "title2": "Questions",
+              "description": "Everything you need to know about starting your bespoke wedding or event journey with WedBliss.",
+              "image": "/other/faq.webp",
+              "faqs": [
+                {
+                  "id": "faq1",
+                  "question": "What is the typical planning timeline for a luxury wedding?",
+                  "answer": "While we frequently plan grand celebrations 9 to 14 months in advance, our nimble concierge team can also design extraordinary weddings with shorter lead times depending on venue availability."
+                },
+                {
+                  "id": "faq2",
+                  "question": "Do you coordinate international destination celebrations?",
+                  "answer": "Yes, destination weddings are our signature specialty. We handle guest logistics, customs liaison, local vendor curation, and on-site event directors worldwide."
+                },
+                {
+                  "id": "faq3",
+                  "question": "How do you tailor the event to our personal taste and budget?",
+                  "answer": "We begin with an in-depth design consultation to create custom mood boards, bespoke menus, and transparent investment allocations tailored precisely to your priorities."
+                },
+                {
+                  "id": "faq4",
+                  "question": "Will our lead planner be on-site throughout the wedding day?",
+                  "answer": "Always. Your dedicated lead coordinator and an experienced on-site production team oversee every moment from dawn until the final guest departure."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "subtitle": "LET'S GET IN TOUCH",
+              "title1": "Your Journey",
+              "title2": "Starts Here.",
+              "description": "Take the first step towards becoming a better athlete. Connect with our team and discover the perfect sports training program for your goals.",
+              "contactInfo": {
+                "phoneTitle": "Call Us",
+                "phone": "+91 XXXXX XXXXX",
+                "emailTitle": "Email Us",
+                "email": "info@xyz.com",
+                "addressTitle": "Visit Our Academy",
+                "address": "123 Main St, New York, NY, USA"
+              },
+              "form": {
+                "title": "Join Our Academy",
+                "description": "Fill in your details and our team will get in touch to guide you through your sporting journey.",
+                "buttonText": "Send Enquiry",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "message": "Your Message",
+                  "messagePlaceholder": "Tell us about your sports interests..."
+                },
+                "messages": {
+                  "sending": "Sending...",
+                  "success": "Thank you! Our team will contact you soon.",
+                  "error": "Unable to send your enquiry. Please try again."
+                }
+              },
+              "image": "/other/gallery_1.webp",
+              "mapUrl": "https://maps.google.com/maps?q=Noida,India&output=embed"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "WhatWeDo",
+                "component": "WedBlissWhatWeDo2"
+              },
+              {
+                "key": "Gallery",
+                "component": "WedBlissGallery2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Faq",
+                "component": "WedBlissFaq2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
